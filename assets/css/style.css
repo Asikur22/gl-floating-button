@@ -1,0 +1,25 @@
+#glfb-button {
+	position: fixed;
+	top: 50%;
+	transform: translateY(-50%);
+	padding: 12px 16px;
+	font-size: 16px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	z-index: 9999;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+	transition: all 0.3s ease;
+	white-space: nowrap;
+	writing-mode: vertical-rl;
+	text-align: center;
+}
+.glfb-align-right {
+	right: 0;
+	border-radius: 8px 0 0 8px;
+}
+.glfb-align-left {
+	left: 0;
+	border-radius: 0 8px 8px 0;
+	writing-mode: vertical-lr;
+}
